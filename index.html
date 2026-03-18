@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription - Douha</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="page">
+
+        <!-- Decorative corner borders -->
+        <span class="corner tl"></span>
+        <span class="corner tr"></span>
+        <span class="corner bl"></span>
+        <span class="corner br"></span>
+
+        <!-- Header -->
+        <div class="form-header">
+            <h1 class="brand-title">Bienvenue</h1>
+            <p class="brand-sub">Formulaire d'inscription</p>
+        </div>
+
+        <form class="form" novalidate>
+
+            <!-- Informations personnelles -->
+            <div class="section">
+                <div class="section-label">Informations personnelles</div>
+
+                <div class="field-row">
+                    <div class="field">
+                        <label>Nom</label>
+                        <input type="text" name="nom" required autocomplete="family-name">
+                    </div>
+                    <div class="field">
+                        <label>Prénom</label>
+                        <input type="text" name="prenom" required autocomplete="given-name">
+                    </div>
+                </div>
+
+                <div class="field-row">
+                    <div class="field">
+                        <label>Email</label>
+                        <input type="email" name="email" required autocomplete="email" placeholder="nomprenom@email.com">
+                    </div>
+                    <div class="field">
+                        <label>Téléphone</label>
+                        <input type="tel" name="telephone" pattern="^0[0-9]{9}$" placeholder="0612345678" required>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Date de naissance -->
+            <div class="section">
+                <div class="section-label">Date de naissance</div>
+                <div class="field half">
+                    <label>Date</label>
+                    <input type="date" name="naissance" max="2008-01-01" required>
+                </div>
+            </div>
+
+            <!-- Sécurité -->
+            <div class="section">
+                <div class="section-label">Sécurité</div>
+                <div class="field-row">
+                    <div class="field">
+                        <label>Mot de passe</label>
+                        <input type="password" name="password"
+                               pattern="^(?=.*[A-Z])(?=.*\d).{8,}$"
+                               title="Minimum 8 caractères, 1 majuscule et 1 chiffre"
+                               placeholder="••••••••"
+                               required>
+                        <span class="hint">8 caractères min · 1 majuscule · 1 chiffre</span>
+                    </div>
+                    <div class="field">
+                        <label>Confirmer mot de passe</label>
+                        <input type="password" name="confirm_password" placeholder="••••••••" required>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pays -->
+            <div class="section">
+                <div class="section-label">Pays</div>
+                <div class="field half">
+                    <label>Sélectionner</label>
+                    <input list="pays" name="pays" required placeholder="Maroc">
+                    <datalist id="pays">
+                        <option value="Maroc">
+                        <option value="France">
+                        <option value="Belgique">
+                        <option value="Canada">
+                    </datalist>
+                </div>
+            </div>
+
+            <!-- Genre -->
+            <div class="section">
+                <div class="section-label">Genre</div>
+                <div class="radio-group">
+                    <label class="radio-pill">
+                        <input type="radio" name="genre" value="femme" required>
+                        <span>♀ Femme</span>
+                    </label>
+                    <label class="radio-pill">
+                        <input type="radio" name="genre" value="homme">
+                        <span>♂ Homme</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Centres d'intérêt -->
+            <div class="section">
+                <div class="section-label">Centres d'intérêt</div>
+                <div class="checkbox-group">
+                    <label class="check-pill">
+                        <input type="checkbox" name="interet" value="AI">
+                        <span>✦ Intelligence Artificielle</span>
+                    </label>
+                    <label class="check-pill">
+                        <input type="checkbox" name="interet" value="Gaming">
+                        <span>✦ Gaming</span>
+                    </label>
+                    <label class="check-pill">
+                        <input type="checkbox" name="interet" value="Data">
+                        <span>✦ Data Science</span>
+                    </label>
+                    <label class="check-pill">
+                        <input type="checkbox" name="interet" value="Security">
+                        <span>✦ Cybersécurité</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Biographie -->
+            <div class="section">
+                <div class="section-label">Biographie</div>
+                <div class="field">
+                    <label>Parlez un peu de vous</label>
+                    <textarea name="bio" maxlength="200" placeholder="Passionnée par l'IA, le développement web..."></textarea>
+                    <span class="hint">200 caractères maximum</span>
+                </div>
+            </div>
+
+            <!-- Photo de profil -->
+            <div class="section">
+                <div class="section-label">Photo de profil</div>
+                <label class="file-upload">
+                    <input type="file" name="photo" accept="image/*">
+                    <div class="file-box">
+                        <span class="file-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-image-up-icon lucide-image-up"><path d="M10.3 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10l-3.1-3.1a2 2 0 0 0-2.814.014L6 21"/><path d="m14 19.5 3-3 3 3"/><path d="M17 22v-5.5"/><circle cx="9" cy="9" r="2"/></svg>
+                        </span>
+                        <span class="file-text">Choisir une photo</span>
+                        <span class="file-sub">JPG, PNG, WEBP</span>
+                    </div>
+                </label>
+            </div>
+
+            <!-- CGU -->
+            <div class="cgu-row">
+                <label class="cgu-label">
+                    <input type="checkbox" required>
+                    J'accepte les conditions générales d'utilisation
+                </label>
+            </div>
+
+            <!-- Submit -->
+            <button type="submit" class="submit-btn">
+                S'inscrire
+            </button>
+
+        </form>
+
+        <!-- Footer -->
+        <div class="form-footer">
+            <div class="footer-line"></div>
+            <p>© 2026 · Douha El Hanbali</p>
+        </div>
+
+    </div>
+
+</body>
+</html>

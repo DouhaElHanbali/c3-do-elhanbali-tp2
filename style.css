@@ -1,0 +1,380 @@
+/* ── Google Fonts imported in HTML ── */
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #e8dcd6;
+    font-family: 'Jost', sans-serif;
+    font-weight: 300;
+    color: #3a2a2a;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+/* ── Page card ── */
+.page {
+    position: relative;
+    max-width: 680px;
+    margin: 0 auto;
+    background-color: #f5eeeb;
+    border-radius: 4px;
+    padding: 52px 56px;
+    box-shadow: 0 8px 40px rgba(100, 60, 60, 0.12);
+}
+
+/* ── Decorative corner borders (like the inspo) ── */
+.corner {
+    position: absolute;
+    width: 28px;
+    height: 28px;
+    border-color: #c9a09a;
+    border-style: solid;
+}
+.corner.tl { top: 14px; left: 14px;  border-width: 1.5px 0 0 1.5px; }
+.corner.tr { top: 14px; right: 14px; border-width: 1.5px 1.5px 0 0; }
+.corner.bl { bottom: 14px; left: 14px;  border-width: 0 0 1.5px 1.5px; }
+.corner.br { bottom: 14px; right: 14px; border-width: 0 1.5px 1.5px 0; }
+
+/* ── Header ── */
+.form-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.brand-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 3rem;
+    font-weight: 400;
+    color: #3a2a2a;
+    letter-spacing: 0.02em;
+    line-height: 1;
+}
+
+.brand-sub {
+    font-size: 0.7rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: #a07878;
+    margin-top: 6px;
+}
+
+/* ── Sections ── */
+.section {
+    margin-bottom: 32px;
+}
+
+.section-label {
+    display: inline-block;
+    font-size: 0.65rem;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #3a2a2a;
+    background-color: #e8d0cc;
+    padding: 4px 10px;
+    margin-bottom: 18px;
+    border-radius: 2px;
+}
+
+/* ── Fields ── */
+.field-row {
+    display: flex;
+    gap: 20px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    margin-bottom: 14px;
+}
+
+.field.half {
+    max-width: 48%;
+}
+
+.field label {
+    font-size: 0.75rem;
+    letter-spacing: 0.06em;
+    color: #7a5a5a;
+    margin-bottom: 6px;
+    font-weight: 400;
+}
+
+.hint {
+    font-size: 0.7rem;
+    color: #b09090;
+    margin-top: 4px;
+    font-style: italic;
+}
+
+/* ── Inputs ── */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="password"],
+input[type="date"],
+input[list],
+textarea {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #c9a09a;
+    padding: 8px 2px;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.88rem;
+    font-weight: 300;
+    color: #3a2a2a;
+    outline: none;
+    transition: border-color 0.3s ease;
+    border-radius: 0;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #c4a8a2;
+    font-style: italic;
+}
+
+input:focus,
+textarea:focus {
+    border-bottom-color: #a56792;
+}
+
+textarea {
+    resize: none;
+    height: 80px;
+    border: 1px solid #c9a09a;
+    border-radius: 4px;
+    padding: 10px 12px;
+    margin-top: 2px;
+}
+
+input[type="text"]:hover,
+input[type="email"]:hover,
+input[type="tel"]:hover,
+input[type="password"]:hover,
+input[type="date"]:hover,
+input[list]:hover,
+textarea:hover,
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+input[type="password"]:focus,
+input[type="date"]:focus,
+input[list]:focus,
+textarea:focus,
+.file-box:hover {
+    border-color: #a56792;
+    background: #fff1f6;
+}
+
+.radio-group,
+.checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.radio-pill,
+.check-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.radio-pill input {
+    display: none;
+}
+
+/* Genre section*/
+.radio-pill span,
+.check-pill span {
+    display: inline-block;
+    padding: 7px 18px;
+    border-radius: 30px;
+    border: 1px solid #c9a09a;
+    font-size: 0.8rem;
+    letter-spacing: 0.05em;
+    color: #7a5a5a;
+    background: transparent;
+    transition: all 0.25s ease;
+    user-select: none;
+}
+
+.radio-pill input:checked + span,
+.check-pill input:checked + span {
+    background-color: #e8d0cc;
+    border-color: #a56792;
+    color: #a56792;
+    font-weight: 500;
+}
+
+.radio-pill:hover span,
+.check-pill:hover span {
+    border-color: #a56792;
+    color: #a56792;
+    background: #a5679217;
+    font-weight: 500;
+}
+
+/* ── Checkbox (Centres d'intérêt) ── */
+.check-pill input {
+    display: none;
+}
+
+.check-pill span {
+    display: inline-block;
+    padding: 7px 18px;
+    border-radius: 30px;
+    border: 1px solid #c9a09a;
+    font-size: 0.8rem;
+    letter-spacing: 0.05em;
+    color: #7a5a5a;
+    background: transparent;
+    transition: all 0.25s ease;
+    user-select: none;
+}
+
+.check-pill input:checked + span {
+    background-color: #e8d0cc;
+    border-color: #a56792;
+    color: #a56792;
+    font-weight: 500;
+}
+
+.check-pill:hover span {
+    border-color: #a56792;
+    color: #a56792;
+}
+
+/* ── CGU checkbox ── */
+.cgu-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.82rem;
+    color: #7a5a5a;
+    cursor: pointer;
+}
+
+.cgu-label input[type="checkbox"] {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    min-width: 15px;
+    border: 1.5px solid #c9a09a;
+    border-radius: 3px;
+    background: transparent;
+    cursor: pointer;
+    accent-color: #a56792;
+    padding: 0;
+    margin: 0;
+}
+
+/* ── File upload ── */
+.file-upload input[type="file"] {
+    display: none;
+}
+
+.file-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    border: 1.5px dashed #c9a09a;
+    border-radius: 8px;
+    padding: 24px;
+    cursor: pointer;
+    transition: border-color 0.3s ease, background 0.3s ease;
+    text-align: center;
+}
+
+.file-box:hover {
+    border-color: #a56792;
+    background: #f9f2f0;
+}
+
+.file-icon {
+    font-size: 0.6rem;
+}
+
+.file-text {
+    font-size: 0.82rem;
+    color: #7a5a5a;
+    letter-spacing: 0.05em;
+}
+
+.file-sub {
+    font-size: 0.7rem;
+    color: #b09090;
+    font-style: italic;
+}
+
+/* ── CGU ── */
+.cgu-row {
+    margin: 24px 0 28px;
+}
+
+/* ── Submit button ── */
+.submit-btn {
+    width: 100%;
+    padding: 14px;
+    background: transparent;
+    border: 1.5px solid #a56792;
+    border-radius: 2px;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: #a56792;
+    cursor: pointer;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.submit-btn:hover {
+    background: #a56792;
+    color: #f5eeeb;
+}
+
+/* ── Footer ── */
+.form-footer {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.footer-line {
+    height: 1px;
+    background: #c9a09a;
+    margin-bottom: 12px;
+    opacity: 0.4;
+}
+
+.form-footer p {
+    font-size: 0.65rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #b09090;
+}
+
+/* ── Responsive ── */
+@media (max-width: 540px) {
+    .page {
+        padding: 36px 24px;
+    }
+    .field-row {
+        flex-direction: column;
+        gap: 0;
+    }
+    .field.half {
+        max-width: 100%;
+    }
+}
